@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-label="The 5 parts of a good prompt, in order">
+  <rect width="800" height="420" rx="16" fill="#f7f5f0"/>
+  <text x="40" y="48" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#1a1a1a">A good prompt has 5 parts, in this order</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="40" y="70" width="720" height="56" rx="10" fill="#1f6feb"/><text x="64" y="105" font-size="18" font-weight="700" fill="#fff">1  Task</text><text x="260" y="105" font-size="16" fill="#dbeafe">What is it, and what should it do?</text>
+    <rect x="40" y="136" width="720" height="56" rx="10" fill="#ffffff" stroke="#d6d0c4"/><text x="64" y="171" font-size="18" font-weight="700" fill="#1a1a1a">2  The stuff to work on</text><text x="380" y="171" font-size="16" fill="#555">Your text, file, image, or data</text>
+    <rect x="40" y="202" width="720" height="56" rx="10" fill="#ffffff" stroke="#d6d0c4"/><text x="64" y="237" font-size="18" font-weight="700" fill="#1a1a1a">3  Steps</text><text x="260" y="237" font-size="16" fill="#555">How to do it, in order</text>
+    <rect x="40" y="268" width="720" height="56" rx="10" fill="#ffffff" stroke="#d6d0c4"/><text x="64" y="303" font-size="18" font-weight="700" fill="#1a1a1a">4  An example</text><text x="380" y="303" font-size="16" fill="#555">Show what good looks like</text>
+    <rect x="40" y="334" width="720" height="56" rx="10" fill="#e8f5e9" stroke="#a8d5a2"/><text x="64" y="369" font-size="18" font-weight="700" fill="#1a1a1a">5  Repeat the important bit</text><text x="430" y="369" font-size="16" fill="#2e7d32">Say the key rule again at the end</text>
+  </g>
+</svg>

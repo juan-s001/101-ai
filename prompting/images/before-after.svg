@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-label="Vague prompt gives a wrong answer, clear prompt gives the right answer">
+  <rect width="800" height="300" rx="16" fill="#f7f5f0"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="40" y="44" font-size="20" font-weight="700" fill="#1a1a1a">Same task. Different prompt.</text>
+    <rect x="40" y="64" width="350" height="200" rx="12" fill="#ffffff" stroke="#e0a0a0"/>
+    <text x="64" y="100" font-size="16" font-weight="700" fill="#b42318">Vague prompt</text>
+    <text x="64" y="132" font-size="15" fill="#333">"Determine what happened</text>
+    <text x="64" y="154" font-size="15" fill="#333">and who is at fault."</text>
+    <text x="64" y="196" font-size="24">⛷️</text>
+    <text x="100" y="200" font-size="16" font-weight="700" fill="#b42318">A ski accident?</text>
+    <text x="64" y="230" font-size="14" fill="#666">No context, so it guesses.</text>
+    <rect x="410" y="64" width="350" height="200" rx="12" fill="#ffffff" stroke="#a8d5a2"/>
+    <text x="434" y="100" font-size="16" font-weight="700" fill="#2e7d32">Clear prompt</text>
+    <text x="434" y="132" font-size="15" fill="#333">"This is a Swedish car</text>
+    <text x="434" y="154" font-size="15" fill="#333">accident form. Read the</text>
+    <text x="434" y="176" font-size="15" fill="#333">form first, then the sketch."</text>
+    <text x="434" y="216" font-size="24">🚗</text>
+    <text x="470" y="220" font-size="16" font-weight="700" fill="#2e7d32">Vehicle B is at fault.</text>
+    <text x="434" y="248" font-size="14" fill="#666">Context + order = right answer.</text>
+  </g>
+</svg>

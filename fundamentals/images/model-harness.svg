@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220" role="img" aria-label="You give a task to the harness, the harness calls the model, the model answers, the harness checks it">
+  <rect width="800" height="220" rx="16" fill="#f7f5f0"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="400" y="36" font-size="20" font-weight="700" fill="#1a1a1a">How a model and a harness fit together</text>
+    <rect x="40" y="70" width="130" height="70" rx="10" fill="#1f6feb"/><text x="105" y="100" font-size="15" font-weight="700" fill="#fff">You</text><text x="105" y="122" font-size="13" fill="#dbeafe">Give a task</text>
+    <text x="188" y="110" font-size="22" fill="#666">→</text>
+    <rect x="206" y="70" width="180" height="70" rx="10" fill="#ffffff" stroke="#d6d0c4"/><text x="296" y="100" font-size="15" font-weight="700" fill="#1a1a1a">Harness</text><text x="296" y="122" font-size="13" fill="#555">Runs the loop, checks work</text>
+    <text x="404" y="110" font-size="22" fill="#666">→</text>
+    <rect x="422" y="70" width="150" height="70" rx="10" fill="#ffffff" stroke="#d6d0c4"/><text x="497" y="100" font-size="15" font-weight="700" fill="#1a1a1a">Model</text><text x="497" y="122" font-size="13" fill="#555">Predicts the next words</text>
+    <text x="590" y="110" font-size="22" fill="#666">→</text>
+    <rect x="608" y="70" width="152" height="70" rx="10" fill="#e8f5e9" stroke="#a8d5a2"/><text x="684" y="100" font-size="15" font-weight="700" fill="#1a1a1a">Answer</text><text x="684" y="122" font-size="13" fill="#2e7d32">Checked, then back to you</text>
+    <text x="400" y="182" font-size="13" fill="#666">The model does the thinking. The harness decides what it can touch, and what gets through.</text>
+  </g>
+</svg>

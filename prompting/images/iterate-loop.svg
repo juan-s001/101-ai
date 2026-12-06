@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180" role="img" aria-label="Try it, see what went wrong, fix one thing, try again">
+  <rect width="800" height="180" rx="16" fill="#f7f5f0"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="400" y="36" font-size="20" font-weight="700" fill="#1a1a1a">Good prompting is a loop, not a one-shot</text>
+    <rect x="40" y="60" width="150" height="70" rx="10" fill="#1f6feb"/><text x="115" y="88" font-size="15" font-weight="700" fill="#fff">1. Try it</text><text x="115" y="110" font-size="13" fill="#dbeafe">Run the prompt</text>
+    <text x="210" y="100" font-size="22" fill="#666">→</text>
+    <rect x="230" y="60" width="150" height="70" rx="10" fill="#ffffff" stroke="#d6d0c4"/><text x="305" y="88" font-size="15" font-weight="700" fill="#1a1a1a">2. See what</text><text x="305" y="110" font-size="13" fill="#555">went wrong</text>
+    <text x="400" y="100" font-size="22" fill="#666">→</text>
+    <rect x="420" y="60" width="150" height="70" rx="10" fill="#ffffff" stroke="#d6d0c4"/><text x="495" y="88" font-size="15" font-weight="700" fill="#1a1a1a">3. Fix one thing</text><text x="495" y="110" font-size="13" fill="#555">Add it to the prompt</text>
+    <text x="590" y="100" font-size="22" fill="#666">→</text>
+    <rect x="610" y="60" width="150" height="70" rx="10" fill="#e8f5e9" stroke="#a8d5a2"/><text x="685" y="88" font-size="15" font-weight="700" fill="#1a1a1a">4. Try again</text><text x="685" y="110" font-size="13" fill="#2e7d32">Repeat until it works</text>
+    <text x="400" y="162" font-size="13" fill="#666">Fix the prompt, not the model. The failure is usually missing context.</text>
+  </g>
+</svg>
