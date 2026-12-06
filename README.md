@@ -4,6 +4,8 @@ Getting started with AI, start to finish.
 
 This is my working notes on using AI well — from everyday use, to prompting clearly, to building with it like an engineer. I add to it as I learn. Nothing here is theory for its own sake. If it does not help me do real work better, it does not go in.
 
+![How a model and a harness fit together](fundamentals/images/model-harness.svg)
+
 ## What is in here
 
 - [Fundamentals](fundamentals/) — what a model is, what inference is, what a harness is, and how they fit together. Short, plain, with one diagram. Start here if the words are new.
@@ -19,18 +21,3 @@ My setup: my own harness calling Ergo on Bedrock, with Doorkeeper as the policy 
 
 [resources.md](resources.md) — 27 resources for durable AI skills, grouped by the seven skills in the IBM video (literacy, asking, collaborating, verifying, synthesizing, judgment, what not to delegate). Start-here five at the top, almost all free.
 
-## How I learn this
-
-I learn by building, not by collecting courses. Doorkeeper is the lab — a real project where prompting, tasking, and agent design either work or they do not.
-
-People I learn from: Boris Cherny, Andrej Karpathy, Chris Olah, Cole Medin, AI Jason.
-
-## What this repo is not
-
-- Not a list of tools. Tools change. Judgment does not.
-- Not a course. No certificates, no modules to finish. Use what helps, skip the rest.
-- Not a shortcut around doing the work. AI makes a good engineer faster. It does not make a careless one good.
-
-## Contributing to myself
-
-When I learn something that changes how I work, I add it here with the date and what changed. Old advice stays visible until it is replaced — I do not quietly rewrite history.

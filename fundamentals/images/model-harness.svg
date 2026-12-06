@@ -8,7 +8,7 @@
     <text x="404" y="110" font-size="22" fill="#666">→</text>
     <rect x="422" y="70" width="150" height="70" rx="10" fill="#ffffff" stroke="#d6d0c4"/><text x="497" y="100" font-size="15" font-weight="700" fill="#1a1a1a">Model</text><text x="497" y="122" font-size="13" fill="#555">Predicts the next words</text>
     <text x="590" y="110" font-size="22" fill="#666">→</text>
-    <rect x="608" y="70" width="152" height="70" rx="10" fill="#e8f5e9" stroke="#a8d5a2"/><text x="684" y="100" font-size="15" font-weight="700" fill="#1a1a1a">Answer</text><text x="684" y="122" font-size="13" fill="#2e7d32">Checked, then back to you</text>
+    <rect x="608" y="70" width="152" height="70" rx="10" fill="#e8f5e9" stroke="#a8d5a2"/><text x="684" y="100" font-size="15" font-weight="700" fill="#1a1a1a">Answer</text><text x="684" y="122" font-size="13" fill="#2e7d32">Checked first</text>
     <text x="400" y="182" font-size="13" fill="#666">The model does the thinking. The harness decides what it can touch, and what gets through.</text>
   </g>
 </svg>
