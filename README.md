@@ -1,4 +1,4 @@
-# AI 101
+# 101 AI
 
 Getting started with AI, start to finish.
 
